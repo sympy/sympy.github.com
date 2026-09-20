@@ -5,13 +5,14 @@
 
 {% block content %}
 
-<h1 class="title">{% trans %}Roadmap{% endtrans %}</h2>
+<h2 class="title">{% trans %}Roadmap{% endtrans %}</h2>
 <div class="inner">
   <p class="first">
     {% trans %}Broadly speaking, any form of purely symbolic mathematical computation is
     in scope for SymPy. However, there are a few things we plan to focus our
     development efforts on.{% endtrans %}
   </p>
+</div>
 
 <h3 class="title">{% trans %}The Assumptions System{% endtrans %}</h3>
 <div class="inner">
@@ -111,10 +112,15 @@
 <div class="inner">
   <p class="first">
     {% trans %}Aside from the above specific items, we are always aiming to
-    improve SymPy in many ways. This includes things like <ul><li>fixing bugs</li><li>better
-    documentation</li><li>improved development tooling</li><li>new features</li><li>better
-    community outreach</li></ul>{% endtrans %}
+    improve SymPy in many ways. This includes things like{% endtrans %}:
   </p>
+  <ul>
+    <li>{% trans %}fixing bugs{% endtrans %}</li>
+    <li>{% trans %}better documentation{% endtrans %}</li>
+    <li>{% trans %}improved development tooling{% endtrans %}</li>
+    <li>{% trans %}new features{% endtrans %}</li>
+    <li>{% trans %}better community outreach{% endtrans %}</li>
+  </ul>
 </div>
 
 {% endblock %}
@@ -122,7 +128,7 @@
 
 {% block sidebarextra %}
 
-<div id="about" class="sidebar_card">
+<div id="git-repository" class="sidebar_card">
     <h3>{% trans %}Git Repository{% endtrans %}</h3>
     <p>
         {% trans %}Main git repository{% endtrans %}:<br/>
