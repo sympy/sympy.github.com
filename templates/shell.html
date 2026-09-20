@@ -17,6 +17,13 @@
 
 {% block extrahead %}
 
+<style>
+  #live-iframe {
+    width: 100%;
+    height: 500px;
+  }
+</style>
+
 <!-- MathJax 3 -->
 <script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"]], "displayMath": [["\\[", "\\]"]]}, "options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
 <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -67,15 +74,9 @@
 
 {% block content %}
 
-  <h1>SymPy Live</h1>
+  <h2>SymPy Live</h2>
 
-  <iframe
-      id="live-iframe"
-      src=""
-      width="100%"
-      height="500px"
-  >
-  </iframe>
+  <iframe id="live-iframe"></iframe>
 
   <div id="usage" class="sidebar_card">
       <h3>Instructions</h3>
@@ -103,13 +104,13 @@
   </p>
   <p>
     {% trans %}The following commands are executed by default:{% endtrans %}
-    <pre>
+  </p>
+  <pre>
 [1]: from sympy import *
      x, y, z, t = symbols('x y z t')
      k, m, n = symbols('k m n', integer=True)
      f, g, h = symbols('f g h', cls=Function)
-    </pre>
-  </p>
+  </pre>
   <p>
     {% trans %}SymPy Live shell is powered by{% endtrans %} <a href="https://jupyterlite.readthedocs.io/en/latest/">JupyterLite</a>.
     {% trans %}It can take up to 30 seconds before the shell code and libraries load completely and become available for using interactively.{% endtrans %}    
