@@ -1585,18 +1585,30 @@ msgstr "Mejoras generales"
 #: templates/roadmap.html:113
 msgid ""
 "Aside from the above specific items, we are always aiming to\n"
-"    improve SymPy in many ways. This includes things like <ul><li>fixing "
-"bugs</li><li>better\n"
-"    documentation</li><li>improved development tooling</li><li>new features</"
-"li><li>better\n"
-"    community outreach</li></ul>"
+"    improve SymPy in many ways. This includes things like"
 msgstr ""
 "Además de los aspectos específicos anteriores, siempre\n"
-"    apuntamos a mejorar SymPy de muchas maneras. Esto incluye cosas como "
-"<ul><li>corregir bugs</li>\n"
-"    <li>mejor documentación</li><li>herramientas de desarrollo mejoradas</"
-"li><li>nuevas funcionalidades\n"
-"    </li><li>mayor acercamiento a la comunidad</li></ul>"
+"    apuntamos a mejorar SymPy de muchas maneras. Esto incluye cosas como"
+
+#: templates/roadmap.html:117
+msgid "fixing bugs"
+msgstr "corregir bugs"
+
+#: templates/roadmap.html:118
+msgid "better documentation"
+msgstr "mejor documentación"
+
+#: templates/roadmap.html:119
+msgid "improved development tooling"
+msgstr "herramientas de desarrollo mejoradas"
+
+#: templates/roadmap.html:120
+msgid "new features"
+msgstr "nuevas funcionalidades"
+
+#: templates/roadmap.html:121
+msgid "better community outreach"
+msgstr "mayor acercamiento a la comunidad"
 
 #: templates/support.html:8
 msgid "General"
