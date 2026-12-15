@@ -1,6 +1,7 @@
 #! /usr/bin/env python
 
 import os
+import posixpath
 import babel
 import babel.dates
 import hashlib
@@ -36,8 +37,9 @@ templates = [
     "shell.html",
 ]
 
-BASE_URL_PREFIX = os.path.join('/', os.environ.get('BASE_URL_PREFIX', ''))
-STATIC_PATH = os.path.join(BASE_URL_PREFIX, "static")
+base_prefix = os.environ.get('BASE_URL_PREFIX', '').strip('/')
+BASE_URL_PREFIX = posixpath.join('/', base_prefix)
+STATIC_PATH = posixpath.join(BASE_URL_PREFIX, "static")
 
 # Sorted alphabetically:
 languages = ["cs", "de", "en", "fr", "nl", "pt", "ru", "zh", "es"]
