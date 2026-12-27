@@ -25,7 +25,15 @@
 <!-- handler for evaluate commands -->
 <script>
   function getURLParameter(name) {
-    return decodeURIComponent((new RegExp('[?|&]' + name + '=' + '([^&;]+?)(&|#|;|$)').exec(location.search)||[,""])[1].replace(/\+/g, '%20'))||null;
+    const match = new RegExp('[?|&]' + name + '=([^&;]+?)(&|#|;|$)').exec(location.search);
+    if (!match) return null;
+    try {
+      return decodeURIComponent(match[1].replace(/\+/g, ' '));
+    } catch (error) {
+      // A malformed optional parameter should not prevent the shell from loading.
+      if (error instanceof URIError) return null;
+      throw error;
+    }
   }
 
   function statementsToCodes(statements) {
