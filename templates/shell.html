@@ -4,12 +4,6 @@
 {% set host = "https://www.sympy.org" %}
 {% set path = "live/repl/" %}
 {% set query = "?toolbar=1&kernel=python" %}
-{% set code1 = "from sympy import *" %}
-{% set code2 = "init_printing()" %}
-{% set code3 = "x, y, z, t = symbols('x y z t')" %}
-{% set code4 = "k, m, n = symbols('k m n', integer=True)" %}
-{% set code5 = "f, g, h = symbols('f g h', cls=Function)" %}
-{% set initcode = "\n".join([code1, code2, code3, code4, code5]) %}
 
 
 {% block title %}SymPy Live{% endblock %}
@@ -44,8 +38,8 @@
   }
 
   $(document).ready(function() {
-    // default iframe src with SymPy initcode
-    var iframe_src = "{{ host }}/{{ path }}{{ query }}&code={{ initcode|urlencode }}";
+    // SymPy Live runs startup commands itself
+    var iframe_src = "{{ host }}/{{ path }}{{ query }}";
     // check if we have additional statements to evaluate in the query string
     var statements = getURLParameter('evaluate');
     if (statements) {
